@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rumah Pintar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navigasi utama -->
+  <header class="navbar">
+    <a class="logo" href="#beranda">🏠 RumahPintar</a>
+
+    <nav aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#perangkat">Perangkat</a>
+    </nav>
+
+    <button class="theme-button" id="themeButton" type="button">
+      🌙 Mode gelap
+    </button>
+  </header>
+
+  <main>
+    <!-- Bagian beranda -->
+    <section class="hero container" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow">TEKNOLOGI UNTUK KEHIDUPAN</p>
+        <h1>Rumah nyaman, cukup dengan satu sentuhan.</h1>
+        <p>
+          Kenali konsep smart home dan kendalikan perangkat rumah
+          dengan mudah dari satu tempat.
+        </p>
+        <a class="primary-button" href="#perangkat">Coba perangkat</a>
+      </div>
+
+      <!-- Ilustrasi emoji agar tidak membutuhkan gambar eksternal -->
+      <div class="hero-art" aria-label="Ilustrasi rumah pintar" role="img">
+        <span class="art-sun">☀️</span>
+        <span class="art-house">🏡</span>
+        <span class="art-sparkle">✨</span>
+      </div>
+    </section>
+
+    <!-- Bagian tentang -->
+    <section class="about container" id="tentang">
+      <p class="eyebrow">TENTANG SMART HOME</p>
+      <h2>Semua jadi lebih praktis</h2>
+      <p>
+        Smart home adalah rumah dengan perangkat yang dapat dikendalikan
+        secara otomatis atau melalui aplikasi. Mulai dari lampu hingga
+        pendingin ruangan, semuanya bisa diatur sesuai kebutuhan.
+      </p>
+    </section>
+
+    <!-- Galeri perangkat yang bisa dicoba -->
+    <section class="devices container" id="perangkat">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">KONTROL RUMAH</p>
+          <h2>Perangkat saya</h2>
+        </div>
+        <p>Tekan tombol untuk menyalakan atau mematikan.</p>
+      </div>
+
+      <div class="device-grid">
+        <article class="device-card">
+          <div class="device-icon" aria-hidden="true">💡</div>
+          <h3>Lampu ruang tamu</h3>
+          <p class="device-status">Status: Menyala</p>
+          <button class="device-toggle" type="button" aria-pressed="true">
+            Matikan
+          </button>
+        </article>
+
+        <article class="device-card">
+          <div class="device-icon" aria-hidden="true">❄️</div>
+          <h3>Pendingin ruangan</h3>
+          <p class="device-status">Status: Menyala</p>
+          <button class="device-toggle" type="button" aria-pressed="true">
+            Matikan
+          </button>
+        </article>
+
+        <article class="device-card">
+          <div class="device-icon" aria-hidden="true">📺</div>
+          <h3>Televisi</h3>
+          <p class="device-status">Status: Mati</p>
+          <button class="device-toggle" type="button" aria-pressed="false">
+            Nyalakan
+          </button>
+        </article>
+
+        <article class="device-card">
+          <div class="device-icon" aria-hidden="true">🔒</div>
+          <h3>Kunci pintu</h3>
+          <p class="device-status">Status: Terkunci</p>
+          <button class="device-toggle" type="button" aria-pressed="true">
+            Buka kunci
+          </button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bagian footer -->
+  <footer class="footer">
+    <p>© 2026 RumahPintar · Rumah nyaman dimulai dari sini.</p>
+  </footer>
+</body>
+</html>
