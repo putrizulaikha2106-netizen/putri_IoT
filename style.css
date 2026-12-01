@@ -1,0 +1,311 @@
+/* Variabel warna untuk mode terang */
+:root {
+  color-scheme: light;
+  --background: #fff0f3;
+  --surface: #fffafb;
+  --text: #59172f;
+  --muted: #86576a;
+  --accent: #a83e62;
+  --accent-hover: #862c4d;
+  --border: #f0ccd7;
+  --shadow: 0 12px 32px rgb(89 23 47 / 8%);
+}
+
+/* Warna yang digunakan saat mode gelap aktif */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #101a35;
+  --surface: #192647;
+  --text: #a9d8ff;
+  --muted: #b7c8e8;
+  --accent: #70bfff;
+  --accent-hover: #99d0ff;
+  --border: #30446c;
+  --shadow: 0 12px 32px rgb(0 0 0 / 18%);
+}
+
+/* Pengaturan dasar halaman */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  transition: background-color 0.25s, color 0.25s;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Konten utama dibatasi lebarnya dan diletakkan di tengah */
+.container {
+  width: min(1100px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+/* Navbar */
+.navbar {
+  width: min(1100px, calc(100% - 40px));
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 26px;
+}
+
+.navbar nav a:hover {
+  color: var(--accent);
+}
+
+.theme-button,
+.device-toggle {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 9px 16px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.theme-button:hover,
+.device-toggle:hover {
+  border-color: var(--accent);
+}
+
+/* Tombol utama */
+.primary-button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+
+.primary-button:hover {
+  background: var(--accent-hover);
+}
+
+/* Bagian beranda */
+.hero {
+  min-height: 410px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  padding-block: 48px;
+}
+
+.hero-copy h1 {
+  max-width: 620px;
+  margin: 8px 0 14px;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.hero-copy > p:not(.eyebrow) {
+  max-width: 540px;
+  color: var(--muted);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.hero-art {
+  position: relative;
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 36px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.art-house {
+  font-size: clamp(8rem, 20vw, 13rem);
+  line-height: 1;
+}
+
+.art-sun,
+.art-sparkle {
+  position: absolute;
+  font-size: 2.5rem;
+}
+
+.art-sun {
+  top: 28px;
+  right: 36px;
+}
+
+.art-sparkle {
+  bottom: 30px;
+  left: 36px;
+}
+
+/* Bagian tentang dan judul bagian perangkat */
+.about {
+  padding-block: 54px;
+  text-align: center;
+}
+
+.about h2,
+.section-heading h2 {
+  margin: 6px 0 12px;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.about > p:last-child {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.devices {
+  padding-block: 42px 72px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.section-heading > p {
+  color: var(--muted);
+}
+
+/* Kartu perangkat tersusun beberapa kolom di layar lebar */
+.device-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.device-card {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.device-icon {
+  min-height: 100px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--background);
+  font-size: 4.5rem;
+}
+
+.device-card h3 {
+  margin: 16px 0 4px;
+}
+
+.device-status {
+  min-height: 26px;
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+
+.device-toggle {
+  width: 100%;
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.device-toggle:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Footer */
+.footer {
+  padding: 22px 20px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Tata letak untuk tablet dan layar yang lebih kecil */
+@media (max-width: 850px) {
+  .device-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tata letak untuk ponsel */
+@media (max-width: 600px) {
+  .navbar {
+    padding-block: 14px;
+    flex-wrap: wrap;
+  }
+
+  .navbar nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .theme-button {
+    padding: 8px 12px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-block: 36px;
+  }
+
+  .hero-art {
+    min-height: 240px;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .device-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .device-card {
+    padding: 20px;
+  }
+}
